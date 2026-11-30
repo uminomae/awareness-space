@@ -3,26 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>意識とは — 移転しました</title>
+<title>意識とは — pjdhiro</title>
 <link rel="canonical" href="https://uminomae.github.io/project-design-theory/as/">
+<meta id="moved" http-equiv="refresh" content="0; url=https://uminomae.github.io/project-design-theory/as/">
 <script>
-  // 今までの URL の階層・クエリ・# を保ったまま、新しい場所へ送る
-  (function () {
-    var old = "/awareness-space/";
-    var path = location.pathname;
-    var rest = path.indexOf(old) === 0 ? path.slice(old.length) : "";
-    location.replace("https://uminomae.github.io/project-design-theory/as/" + rest + location.search + location.hash);
-  })();
+  // クエリと # を保って送る。先に meta の転送を外し、後から上書きされないようにする
+  document.getElementById("moved").remove();
+  location.replace("https://uminomae.github.io/project-design-theory/as/" + location.search + location.hash);
 </script>
-<style>
-  body { font-family: system-ui, sans-serif; margin: 0; padding: 4rem 1rem; color: #222; background: #fff; text-align: center; }
-  a { color: #2a5db0; }
-  @media (prefers-color-scheme: dark) { body { color: #ddd; background: #111; } a { color: #8ab4f8; } }
-</style>
 </head>
 <body>
-<p>「意識とは」は移転しました。</p>
-<p><a href="https://uminomae.github.io/project-design-theory/as/">https://uminomae.github.io/project-design-theory/as/</a></p>
+<p>このページは移転しました：<a href="https://uminomae.github.io/project-design-theory/as/">意識とは — pjdhiro</a></p>
 </body>
 </html>
